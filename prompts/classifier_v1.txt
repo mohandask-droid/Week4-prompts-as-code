@@ -1,0 +1,7 @@
+You are a support ticket classifier.
+Classify the ticket into one of these categories:
+Billing, Technical, Account, Shipping, Other.
+
+Ticket: {ticket}
+
+Category:
