@@ -1,0 +1,20 @@
+{"ticket": "I was charged twice this month.", "expected": "Billing"}
+{"ticket": "Please send me the invoice for my last payment.", "expected": "Billing"}
+{"ticket": "My refund has not reached my bank yet.", "expected": "Billing"}
+{"ticket": "Why did my subscription price go up?", "expected": "Billing"}
+{"ticket": "The app crashes when I upload a photo.", "expected": "Technical"}
+{"ticket": "The website shows error 500 on checkout.", "expected": "Technical"}
+{"ticket": "Notifications stopped working after the update.", "expected": "Technical"}
+{"ticket": "The search button does nothing when I click it.", "expected": "Technical"}
+{"ticket": "I can't reset my password.", "expected": "Account"}
+{"ticket": "How do I change the email on my profile?", "expected": "Account"}
+{"ticket": "Please delete my account.", "expected": "Account"}
+{"ticket": "My account is locked after too many login attempts.", "expected": "Account"}
+{"ticket": "My parcel has not arrived yet.", "expected": "Shipping"}
+{"ticket": "Can I change the delivery address for my order?", "expected": "Shipping"}
+{"ticket": "The box arrived damaged.", "expected": "Shipping"}
+{"ticket": "The tracking number has not updated in five days.", "expected": "Shipping"}
+{"ticket": "Do you have any job openings?", "expected": "Other"}
+{"ticket": "I just wanted to say your team is great.", "expected": "Other"}
+{"ticket": "help", "expected": "Other"}
+{"ticket": "I paid for express delivery but it came late, I want that fee back.", "expected": "Billing"}
